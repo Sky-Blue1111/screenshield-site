@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="sample.xsl"?>
+<!-- A made-up invoice that brings its own design along: the style sheet sample.xsl next to it. -->
+<invoice number="2026-0412" date="2026-12-02" due="2027-01-01" currency="EUR">
+  <seller>
+    <name>Blue Door Print Shop</name>
+    <street>Harbour Street 14</street>
+    <town>Galway, Ireland</town>
+  </seller>
+  <buyer>
+    <name>Café Aurora</name>
+    <street>Market Square 3</street>
+    <town>Cork, Ireland</town>
+  </buyer>
+  <item quantity="250" price="0.42">
+    <name>Menu cards</name>
+    <text>A5, 300 g, matt, printed on both sides</text>
+  </item>
+  <item quantity="40" price="1.90">
+    <name>Table cards</name>
+    <text>Folded, for small tables</text>
+  </item>
+  <item quantity="1" price="12.00">
+    <name>Delivery</name>
+  </item>
+  <tax rate="23">44.39</tax>
+</invoice>

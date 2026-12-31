@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>XML Opener: XML files as readable pages</title>
+<meta name="description" content="XML Opener shows XML files as the pages they were made to be: invoices, letters, reports, medical records. Help, common fixes and contact.">
+<link rel="icon" href="icon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="icon-128.png">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="name" href="./"><img src="icon-32.png" width="26" height="26" alt="">XML Opener</a>
+  <nav aria-label="Main"><a href="#help">Help</a> &nbsp; <a href="#contact">Contact</a> &nbsp; <a href="privacy/">Privacy</a></nav>
+</div></header>
+
+<main>
+<div class="wrap hero">
+  <div>
+    <h1>XML files, shown as the pages they were made to be</h1>
+    <p class="lede">An invoice, a letter from a public office, a report, a medical record: many XML files carry their own design. Chrome and Microsoft Edge used to show it and stopped in late 2026. XML Opener brings it back, and lays out the files that never had a design.</p>
+    <div class="ways"><a class="btn second" href="sample.xml">Open a sample document</a></div>
+    <p class="quiet">The sample is a small XML file with a style sheet. With XML Opener you see an invoice. Without it, you see its code.</p>
+  </div>
+  <div class="specimen" aria-hidden="true">
+<pre>&lt;<i>Invoice</i> xmlns="urn:oas
+  &lt;<i>cbc:ID</i>&gt;2026-0412&lt;/
+  &lt;<i>cbc:IssueDate</i>&gt;2026
+  &lt;<i>cac:PartyName</i>&gt;
+    &lt;<i>cbc:Name</i>&gt;Blue Do
+  &lt;/<i>cac:PartyName</i>&gt;
+  &lt;<i>cac:InvoiceLine</i>&gt;
+    &lt;<i>cbc:ID</i>&gt;1&lt;/<i>cbc:ID</i>
+    &lt;<i>cbc:InvoicedQuan</i>
+    &lt;<i>cbc:LineExtensio</i>
+    &lt;<i>cbc:Name</i>&gt;Menu ca
+  &lt;/<i>cac:InvoiceLine</i>&gt;
+  &lt;<i>cac:InvoiceLine</i>&gt;
+    &lt;<i>cbc:ID</i>&gt;2&lt;/<i>cbc:ID</i>
+    &lt;<i>cbc:Name</i>&gt;Table c
+  &lt;/<i>cac:InvoiceLine</i>&gt;
+  &lt;<i>cac:LegalMonetar</i>
+    &lt;<i>cbc:PayableAmo</i>
+&lt;/<i>Invoice</i>&gt;</pre>
+    <div class="leaf"><b>Invoice</b><small>2026-0412<br>Dec 2, 2026</small><hr>
+      <div class="row"><span>Menu cards</span><span>105.00</span></div><div class="row"><span>Table cards</span><span>76.00</span></div><div class="row"><span>Delivery</span><span>12.00</span></div><div class="row"><span>Tax amount</span><span>44.39</span></div>
+      <div class="row due"><span>Total</span><span>€237.39</span></div></div>
+  </div>
+</div>
+
+<div class="wrap"><article class="sheet" id="help">
+<h2>Three ways to open a file</h2>
+<div class="three">
+  <section><h3>Drop it</h3><p>Click the XML Opener button next to the address bar and choose <strong>Open files</strong>. Then drop files, a folder or a ZIP file onto the page.</p></section>
+  <section><h3>Follow a link</h3><p>XML documents on websites turn into pages by themselves. There is nothing to click.</p></section>
+  <section><h3>Double-click it</h3><p>The browser needs your permission for files on your computer. <a href="#double-click">Here is how to switch it on</a>.</p></section>
+</div>
+
+<h2>When something doesn't look right</h2>
+
+<h3 id="double-click">A file from my computer still shows as code</h3>
+<ol>
+  <li>Right-click the XML Opener button next to the address bar and choose <strong>Manage extension</strong>.</li>
+  <li>Switch on <strong>Allow access to file URLs</strong>.</li>
+  <li>Open the file again.</li>
+</ol>
+<p>Extensions can't switch this on by themselves.</p>
+
+<h3>A double-click opens another program</h3>
+<p>Set the browser in which you use XML Opener as the usual program for XML files:</p>
+<ul>
+  <li><strong>Windows:</strong> right-click the file, choose <strong>Open with</strong>, then <strong>Choose another app</strong>, pick Google Chrome or Microsoft Edge and confirm with <strong>Always</strong>.</li>
+  <li><strong>Mac:</strong> select the file, press Command and I, pick the browser under <strong>Open with</strong> and click <strong>Change All</strong>.</li>
+</ul>
+
+<h3>“This file uses the style sheet …, which could not be found”</h3>
+<p>The design of such a file is in a second file that ends in <code>.xsl</code> or <code>.xslt</code>. If you have it, click <strong>Choose the style sheet…</strong>, or drop both files onto the page of XML Opener together. If you don't, ask whoever sent you the document for it. Until then you see the data in our own layout.</p>
+
+<h3>“The style sheet … of this file does not work”</h3>
+<p>XML Opener understands XSLT 1.0, the version that browsers had. Style sheets written for version 2.0 or 3.0 never worked in browsers. The data is shown in our own layout instead.</p>
+
+<h3>A document on a website still shows as code</h3>
+<ul>
+  <li>If the file names no style sheet, the browser's own view stays, because on websites code is often what people want to see. Click the XML Opener button and choose <strong>Open in the list</strong> to read the data. Invoices, bank statements and medical records in a format we know are laid out at once.</li>
+  <li>If you have another extension that shows XML files, switch one of the two off.</li>
+  <li>Extensions don't work on the browser's own pages and in the Chrome Web Store.</li>
+</ul>
+
+<h3 id="myinvois">I downloaded an e-invoice from MyInvois and can't read it</h3>
+<p>The <strong>Download</strong> button of Malaysia's MyInvois portal saves a data file that ends in <code>.xml</code> or <code>.json</code>, with the invoice packed inside. Click the XML Opener button, choose <strong>Open files</strong> and drop the file onto the page: you see the invoice with supplier, buyer, items and tax, and can save it as PDF. Drop several at once to get an Excel table of all of them.</p>
+
+<h3>I'd like to see the code</h3>
+<p>Click <strong>Show the code</strong> above the document or, for a page with its own style sheet, press Ctrl and U (on a Mac: Option, Command and U).</p>
+
+<h2>What XML Opener can read</h2>
+<div class="scroll"><table>
+<thead><tr><th>File</th><th>What you see</th></tr></thead>
+<tbody>
+<tr><td>Any XML file with an XSLT 1.0 style sheet</td><td>The page its author designed</td></tr>
+<tr><td>Electronic invoices: UBL (also XRechnung, Peppol and MyInvois), CII (also Factur-X, ZUGFeRD and XRechnung), FatturaPA, KSeF, CFDI, NF-e and NFS-e, Facturae</td><td>An invoice with seller, buyer, items, taxes and the amount due, if the file has no design of its own</td></tr>
+<tr><td>E-invoices in JSON, one of the two forms that MyInvois uses in Malaysia</td><td>The same page as for the XML form</td></tr>
+<tr><td>Bank statements in the camt.052, 053 and 054 formats</td><td>Balances and bookings</td></tr>
+<tr><td>Medical records in the CDA format</td><td>The sections and tables of the record</td></tr>
+<tr><td>Any other XML file on your computer or in the list</td><td>Names and values side by side, and a table where something repeats</td></tr>
+<tr><td>ZIP files, signed files (.p7m, .xsig), PDF files with an invoice inside</td><td>The documents in them</td></tr>
+</tbody></table></div>
+<p>Our own layouts are an aid for reading. The file itself remains the original.</p>
+
+<h2 id="pro">Free and Pro</h2>
+<p>Opening, reading and printing documents one by one is free, without a limit. Excel tables, printing a whole list and renamed copies are free for up to 5 documents at once. Pro removes this limit. It costs $19, once: no subscription, on all your computers.</p>
+<h3>I paid, but Pro isn't on</h3>
+<p>Try to save an Excel table with more than 5 documents in the list, choose <strong>I have already paid</strong> and use the e-mail address you paid with. The same way switches Pro on on your other computers.</p>
+<h3>Receipts</h3>
+<p>Payments run through ExtensionPay and Stripe. The receipt comes from ScreenShield, the name of our first extension.</p>
+<h3>Refunds</h3>
+<p>If Pro isn't right for you, <a href="#contact">write to us</a> within 14 days of your payment and you get all of it back. This doesn't limit any rights you have under the laws of your country.</p>
+
+<h2 id="contact">Contact</h2>
+<p><a href="https://docs.google.com/forms/d/e/1FAIpQLSfTGWr9dR08NcUZBFjcg90DJsccIaPXDYEy-J5T1LtSui0Bfw/viewform">Send us a message</a> about a problem, a payment or an idea. The form carries the name of ScreenShield, our first extension, so please mention XML Opener. Leave your e-mail address if you'd like an answer; we usually reply within 2 business days.</p>
+<p>If a document doesn't look right, tell us what kind of file it is and what is missing. Please don't send documents with real names or amounts in them.</p>
+</article></div>
+</main>
+
+<footer class="foot"><div class="wrap"><span>© 2026 XML Opener</span><a href="privacy/">Privacy policy</a></div></footer>
+</body>
+</html>
