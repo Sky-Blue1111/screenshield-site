@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>E-Invoice Downloader for MyInvois: a whole month as PDF and Excel</title>
+<meta name="description" content="Help for E-Invoice Downloader: save the e-invoices of a month from MyInvois as PDF, Excel and original files. Common questions, price and contact.">
+<link rel="canonical" href="https://sky-blue1111.github.io/screenshield-site/einvoice/">
+<link rel="alternate" hreflang="en" href="https://sky-blue1111.github.io/screenshield-site/einvoice/">
+<link rel="alternate" hreflang="ms" href="https://sky-blue1111.github.io/screenshield-site/einvoice/ms/">
+<link rel="alternate" hreflang="zh-CN" href="https://sky-blue1111.github.io/screenshield-site/einvoice/zh-CN/">
+<link rel="alternate" hreflang="x-default" href="https://sky-blue1111.github.io/screenshield-site/einvoice/">
+<link rel="icon" href="icon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="icon-128.png">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="name" href="./"><img src="icon-128.png" width="30" height="30" alt="">E-Invoice Downloader</a>
+  <nav aria-label="Main"><a href="./#help">Help</a> <a href="./#price">Price</a> <a href="./#contact">Contact</a></nav>
+  <nav class="langs" aria-label="Language"><a href="" lang="en" hreflang="en" aria-current="page">English</a> <a href="ms/" lang="ms" hreflang="ms">Bahasa Melayu</a> <a href="zh-CN/" lang="zh-CN" hreflang="zh-CN">简体中文</a></nav>
+</div></header>
+<main>
+<div class="wrap hero">
+  <div>
+    <h1>Save a month of e-invoices from MyInvois at once</h1>
+    <p class="lede">A PDF of every invoice with its QR code, an Excel table that adds up by itself, and the original files. You sign in as usual, choose a month and click Save.</p>
+    <p class="ways"><a class="btn second" href="#start">How it works</a></p>
+    <p class="quiet">An independent tool. It is not made by LHDN and has no connection with LHDN.</p>
+  </div>
+  <img src="book.webp" width="636" height="690" alt="An invoice as a PDF page, behind it a pink sheet with amounts and a yellow sheet with the original data">
+</div>
+
+<div class="wrap"><article class="sheet">
+<h2 id="start">How it works</h2>
+<ol class="steps">
+  <li><strong>Open it.</strong> Click the button of <span class="nb">E-Invoice Downloader</span> next to the address bar.</li>
+  <li><strong>Sign in.</strong> Click <b>Open MyInvois</b> and sign in as usual. If MyTax comes first, choose the company there whose invoices you need, and then MyInvois in the menu at the top.</li>
+  <li><strong>Save.</strong> Go back to the page of the extension. The invoices are there. Choose the month and click <b>Save</b>.</li>
+</ol>
+<p>Want to look around first? <b>Try it with sample invoices</b> shows everything with companies that don't exist. You need no account for it.</p>
+<img class="view" src="list-en.webp" width="1240" height="640" alt="The list of a month: date, company, number and total of every invoice, and beside it what to save them as">
+<p class="under">With sample invoices. None of these companies exist.</p>
+
+<h2 id="help">When something doesn't look right</h2>
+<h3>The page goes on waiting after I signed in</h3>
+<p>The extension reads the list through the tab in which MyInvois is open, so that tab has to stay open. If you see MyTax there, choose MyInvois in the menu at the top. If MyInvois is open and nothing happens, load that tab again.</p>
+<h3>I see the invoices of another company</h3>
+<p>The list belongs to the company you chose in MyTax. Change to the other company there and open MyInvois again. The page of the extension follows.</p>
+<h3>An invoice is missing</h3>
+<ul>
+  <li>MyInvois sorts documents by the day they were issued. That can be earlier than the day you received them, so look at the month before, too.</li>
+  <li>Look under <b>Received</b> and under <b>Issued</b>. A self-billed invoice is issued by the buyer. If you are the seller, you find it under <b>Received</b>.</li>
+  <li>Click the round arrow above the list to read it again. The supplier may have sent the invoice a moment ago.</li>
+  <li>A normal receipt from a shop is not in MyInvois under your name. You have to ask the shop for an e-invoice.</li>
+</ul>
+<h3>“Changed after you saved it”</h3>
+<p>The document no longer has the state it had when you saved it, for instance because the supplier cancelled it. Save it again, so that your files match.</p>
+<h3>“MyInvois has signed you out”</h3>
+<p>MyInvois ends every session after some time. Sign in again in its tab. The saving then goes on where it stopped.</p>
+<h3>“MyInvois asks for a break” or “MyInvois turned the request down”</h3>
+<p>The extension then stops and changes nothing. Wait a few minutes and click <b>Go on</b>. What is already on your computer isn't fetched again. If it happens every time, please <a href="#contact">tell us</a>.</p>
+<h3>There is no PDF for one of the invoices</h3>
+<p>Then the extension couldn't read it. The original file is in the ZIP file all the same. Please <a href="#contact">tell us</a> what is special about this invoice, without names and amounts.</p>
+<h3>Where are the files?</h3>
+<p>In your Downloads folder, in one ZIP file with the month and your company in its name. On Windows, right-click it and choose <b>Extract All</b>. On a Mac, double-click it.</p>
+
+<h2 id="files">What you get</h2>
+<div class="scroll"><table>
+<thead><tr><th>File</th><th>What is in it</th></tr></thead>
+<tbody>
+<tr class="white"><td>PDF</td><td>Seller and buyer with their numbers, the items, the taxes, the amount to pay, and the QR code that leads to the document in MyInvois. One file for each invoice, or one for all with bookmarks. In English or Malay.</td></tr>
+<tr class="pink"><td>Excel</td><td>Four sheets: the invoices, all items, the totals by company and the totals by tax. Credit notes and refund notes carry a minus. Cancelled documents are listed, but don't count.</td></tr>
+<tr class="yellow"><td>Original files</td><td>The XML or JSON files exactly as they were issued. Keep them with your records: they are the e-invoices.</td></tr>
+</tbody></table></div>
+<p>The PDF is a copy for reading. What counts is the original file and the document in MyInvois.</p>
+
+<h2 id="price">Price</h2>
+<p>Ten invoices a day are free, with everything the extension can do. If you save the same invoice twice on one day, it counts once. For more than ten a day you unlock the extension for RM99. You pay once, and there is no subscription.</p>
+<h3>I paid, but it isn't unlocked</h3>
+<p>Choose more than ten invoices and click <b>Save</b>, then choose <b>I have already paid</b> and use the e-mail address you paid with. In the same way you unlock the extension on your other computers.</p>
+<h3>Receipts</h3>
+<p>Payments run through ExtensionPay and Stripe. The receipt comes from ScreenShield, the name of our first extension.</p>
+<h3>Refunds</h3>
+<p>If it isn't right for you, <a href="#contact">write to us</a> within 14 days of your payment and you get all of it back. This doesn't limit any rights you have under the law.</p>
+
+<h2 id="safe">What it does in MyInvois, and what it doesn't</h2>
+<ul>
+  <li>It asks MyInvois only while you use its page, with the sign-in of your open tab.</li>
+  <li>It reads the list and the invoices you chose. It can't issue, cancel or reject anything.</li>
+  <li>It takes its time: after the first few, one invoice every two seconds.</li>
+  <li>It never sees your password and doesn't keep the sign-in. Your invoices go straight to your computer and never reach us. The <a href="privacy/">privacy policy</a> has the details.</li>
+</ul>
+
+<h2 id="contact">Contact</h2>
+<p><a href="https://docs.google.com/forms/d/e/1FAIpQLSfTGWr9dR08NcUZBFjcg90DJsccIaPXDYEy-J5T1LtSui0Bfw/viewform">Send us a message</a> about a problem, a payment or an idea, in English, Malay or Chinese. The form carries the name of ScreenShield, our first extension, so please mention <span class="nb">E-Invoice Downloader</span>. Leave your e-mail address if you'd like an answer. We usually reply within 2 business days.</p>
+<p>Please don't send invoices, or pictures with real names and amounts.</p>
+</article></div>
+</main>
+<footer class="foot"><div class="wrap"><span>An independent tool. It is not made by LHDN and has no connection with LHDN.</span> <a href="./privacy/">Privacy policy</a></div></footer>
+</body>
+</html>
