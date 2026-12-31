@@ -90,8 +90,30 @@
 <h3 id="myinvois">I downloaded an e-invoice from MyInvois and can't read it</h3>
 <p>The <strong>Download</strong> button of Malaysia's MyInvois portal saves a data file that ends in <code>.xml</code> or <code>.json</code>, with the invoice packed inside. Click the XML Opener button, choose <strong>Open files</strong> and drop the file onto the page: you see the invoice with supplier, buyer, items and tax, and can save it as PDF. Drop several at once to get an Excel table of all of them.</p>
 
+<h3>A PDF doesn't open in the list</h3>
+<p>XML Opener shows the data inside of a PDF, not the PDF itself. Most PDFs carry no such data; your browser or your usual PDF program opens them.</p>
+
 <h3>I'd like to see the code</h3>
 <p>Click <strong>Show the code</strong> above the document or, for a page with its own style sheet, press Ctrl and U (on a Mac: Option, Command and U).</p>
+
+<h2 id="before-paying">Check before you pay</h2>
+<p>Some PDF invoices carry the same invoice a second time inside, as data for accounting programs. People read the page, programs read the data, and the two can differ: after a mistake, or because somebody changed the bank account on the page while the e-mail was on its way. When you open such a PDF on the page of XML Opener, it compares both and tells you above the invoice.</p>
+<div class="scroll"><table>
+<thead><tr><th>You are told when</th><th>What to do</th></tr></thead>
+<tbody>
+<tr><td>the page of the PDF names another account than the data inside</td><td>Ask the supplier before you pay. Use a phone number you already had, not one from the invoice.</td></tr>
+<tr><td>two invoices from the same supplier in your list name different accounts</td><td>Ask in the same way. Suppliers do change banks, and people who send false invoices say so, too.</td></tr>
+<tr><td>the check digits of an account are wrong</td><td>Such an account can't exist. Often it is a typing error.</td></tr>
+<tr><td>the amount in the data can't be found on the page</td><td>Compare the two yourself. The supplier can tell you which one counts.</td></tr>
+<tr><td>the same invoice is in the list more than once</td><td>Pay it once.</td></tr>
+</tbody></table></div>
+<p>The last column of the Excel table says the same for every invoice.</p>
+<h3>What it can't do</h3>
+<ul>
+  <li>It can't prove that an invoice is genuine. If the page and the data were both changed, they agree with each other.</li>
+  <li>It can't read pages that are only pictures, such as scans. It then says that there was nothing to compare.</li>
+  <li>It compares the files that are in the list at the same time. It doesn't remember accounts from earlier days.</li>
+</ul>
 
 <h2>What XML Opener can read</h2>
 <div class="scroll"><table>
@@ -103,12 +125,12 @@
 <tr><td>Bank statements in the camt.052, 053 and 054 formats</td><td>Balances and bookings</td></tr>
 <tr><td>Medical records in the CDA format</td><td>The sections and tables of the record</td></tr>
 <tr><td>Any other XML file on your computer or in the list</td><td>Names and values side by side, and a table where something repeats</td></tr>
-<tr><td>ZIP files, signed files (.p7m, .xsig), PDF files with an invoice inside</td><td>The documents in them</td></tr>
+<tr><td>ZIP files, signed files (.p7m, .xsig), PDF files with an invoice inside</td><td>The documents in them. For PDF files also <a href="#before-paying">whether page and data agree</a></td></tr>
 </tbody></table></div>
 <p>Our own layouts are an aid for reading. The file itself remains the original.</p>
 
 <h2 id="pro">Free and Pro</h2>
-<p>Opening, reading and printing documents one by one is free, without a limit. Excel tables, printing a whole list and renamed copies are free for up to 5 documents at once. Pro removes this limit. It costs $19, once: no subscription, on all your computers.</p>
+<p>Opening, reading and printing documents one by one is free, without a limit. The check before you pay is free, too. Excel tables, printing a whole list and renamed copies are free for up to 5 documents at once. Pro removes this limit. It costs $19, once: no subscription, on all your computers.</p>
 <h3>I paid, but Pro isn't on</h3>
 <p>Try to save an Excel table with more than 5 documents in the list, choose <strong>I have already paid</strong> and use the e-mail address you paid with. The same way switches Pro on on your other computers.</p>
 <h3>Receipts</h3>
@@ -122,6 +144,6 @@
 </article></div>
 </main>
 
-<footer class="foot"><div class="wrap"><span>© 2026 XML Opener</span><a href="privacy/">Privacy policy</a></div></footer>
+<footer class="foot"><div class="wrap"><span>© 2027 XML Opener</span><a href="privacy/">Privacy policy</a></div></footer>
 </body>
 </html>
